@@ -1,0 +1,160 @@
+# Language of Gusto - Business Terminology Guide
+
+**Purpose:** This document defines company-specific terminology, product names, business concepts, and preferred language to ensure consistent communication in analytics.
+
+---
+
+## Business Metrics & KPIs
+
+### Revenue Metrics
+- **ARR (Annual Recurring Revenue)**: [Add definition]
+- **MRR (Monthly Recurring Revenue)**: [Add definition]
+- **Net ARR**: [Add definition]
+- **Gross ARR**: [Add definition]
+
+### Customer Metrics
+- **Payroll Joins**: Count of distinct customers with a non-null join_date
+- **Customer Cohorts**: [Add definition]
+- **Customer Segments**: [Add definition]
+
+### Product Metrics
+- **[Add your product metrics]**
+
+---
+
+## Product Names & Features
+
+### Core Products
+- **[Product Name]**: [Description]
+- **[Product Name]**: [Description]
+
+### Features
+- **[Feature Name]**: [Description]
+- **[Feature Name]**: [Description]
+
+---
+
+## Organizational Terms
+
+### Departments
+- **CX**: Customer Experience
+- **[Department Name]**: [Description]
+
+### Roles & Personas
+- **[Role Name]**: [Description]
+
+---
+
+## Data Terminology
+
+### Data Models
+- **Fct (Fact tables)**: Tables containing measurable, quantitative data
+  - Example: `fct_arr`, `fct_customer_activity`
+- **Dim (Dimension tables)**: Tables containing descriptive attributes
+  - Example: `dim_customer`, `dim_product`
+
+### Data Sources
+- **DBT (Data Build Tool)**: Data transformation framework
+- **[Data Source Name]**: [Description]
+
+---
+
+## Common Acronyms
+
+### Business Acronyms
+- **YoY**: Year-over-Year
+- **QoQ**: Quarter-over-Quarter
+- **YTD**: Year-to-Date
+- **QTD**: Quarter-to-Date
+- **MTD**: Month-to-Date
+- **ARPU**: Average Revenue Per User
+- **LTV**: Lifetime Value
+- **CAC**: Customer Acquisition Cost
+- **[Add more]**
+
+### Technical Acronyms
+- **[Acronym]**: [Definition]
+
+---
+
+## Formatting Standards
+
+### Always Use
+- **Currency**: `$2.5M`, `$850K`, `$1.2B` (never spell out "million" or use full numbers)
+- **Percentages**: `12.5%`, `2.34%` (with appropriate precision)
+- **Large numbers**: `1.2K`, `45.3M` (with K/M/B suffixes)
+
+### Never Use
+- ❌ Spelled out numbers: "2.5 million dollars"
+- ❌ Full numbers with many zeros: "$2,500,000"
+- ❌ Lowercase acronyms: "arr" (should be "ARR")
+
+---
+
+## Business Context
+
+### Company Stage
+- **[Add context about company stage, focus areas]**
+
+### Key Business Drivers
+- **[Driver 1]**: [Description]
+- **[Driver 2]**: [Description]
+
+### Strategic Priorities
+- **[Priority 1]**: [Description]
+- **[Priority 2]**: [Description]
+
+---
+
+## Domain-Specific Concepts
+
+### [Domain Name]
+- **[Concept]**: [Definition]
+- **[Concept]**: [Definition]
+
+---
+
+## Usage Guidelines
+
+1. **Consistency**: Always use the same term for the same concept
+2. **Clarity**: Define acronyms on first use in any conversation
+3. **Accuracy**: Use precise business definitions, not generic terms
+4. **Context**: Provide relevant business context when presenting data
+5. **Format**: Always follow formatting standards for numbers and currency
+
+---
+
+## Examples
+
+### Good ✅
+```
+"Current ARR is $145.3M, up 28% YoY. This growth is driven by enterprise 
+customers, with 1.2K new payroll joins in Q3."
+```
+
+### Bad ❌
+```
+"Current annual recurring revenue is $145,300,000, up 28 percent year over 
+year. This growth is driven by enterprise customers, with 1,200 new payroll 
+joins in quarter 3."
+```
+
+---
+
+## Updates & Maintenance
+
+**Last Updated**: [Date]  
+**Owner**: [Team/Person]  
+**Review Frequency**: [e.g., Quarterly]
+
+**Change Log**:
+- [Date]: [Change description]
+
+---
+
+**Instructions for AI Agent:**
+- Always reference this guide for company-specific terminology
+- Follow formatting standards strictly
+- Use proper acronym case (ARR, MRR, YoY)
+- Provide business context using these definitions
+- Flag any ambiguous terms that need clarification

@@ -1,0 +1,21 @@
+{
+  "servers": {
+    "metrics-cube-mcp-server-local": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--project",
+        "/Users/babak.bashiri/workspace/data-mcp/servers/cube",
+        "cube-mcp-server"
+      ],
+      "env": {
+        "CUBE_API_URL": "https://metrics-cube.staging.zp-int.com/cubejs-api",
+        "CUBE_API_SECRET": "3fnJ5LH6fHYVFpuhg",
+        "MCP_TRANSPORT": "stdio",
+        "LOG_LEVEL": "INFO"
+      }
+    }
+  }
+}
+
